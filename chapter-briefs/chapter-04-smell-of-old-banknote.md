@@ -47,10 +47,10 @@
 
 ## 历史边界
 
-- 已核实：具体年代制度未核实，不写精确工资、物价和法规。
-- 待核实：非正规就业制度、泡沫后家庭教育支出、旧钞流通细节。
+- 已核实：已建立泡沫后就业/教育支出/旧钞主题卡；官方统计和银行券页面仅支持研究入口，正文不写精确数值。
+- 待核实：非正规就业制度、泡沫后家庭教育支出、福泽一万日元各版发行和流通细节。
 - 艺术加工：佐伯直人为虚构宿主，可后续改为高桥亲属或祖父学生。
-- 对应来源卡：`postwar-mobility-and-corporate-life.md`；`contemporary-education-and-mobility.md`
+- 对应来源卡：`bubble-after-employment-education.md`；`postwar-mobility-and-corporate-life.md`；`contemporary-education-and-mobility.md`
 
 ## 章末推进
 

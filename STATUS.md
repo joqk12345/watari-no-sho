@@ -4,8 +4,8 @@
 
 - 工作书名：《渡海之书》
 - 当前版本：0.2.1-core-setting-lock
-- 当前阶段：核心设定锁定完成，进入前六章研究与试写准备
-- 正文状态：未开始正式章节；仅有声音测试片段 `drafts/opening-fragment.md`
+- 当前阶段：全书第一版初稿完成，进入整书审读、史料复核与第二轮扩写规划
+- 正文状态：已完成正式第1—36章初稿；全书第一版初稿完成，暂不新增主线章节
 - 目标章节数：36章
 - 初稿目标：约10万—14万汉字
 - 叙事结构：现代调查线与历史附着线双螺旋、非线性推进
@@ -21,8 +21,35 @@
 - 更新 `project/08-continuity-ledger.md`：现代时间线、附着顺序、抄本流转链、人物年龄和物件线。
 - 创建 `drafts/opening-fragment.md` 作为不超过1500字的叙事声音试片。
 - 创建 `project/11-core-setting-lock.md`，归档作者锁定决策。
+- 完成 `drafts/chapter-01-scraped-good.md`、`drafts/chapter-02-unreadable-voice.md` 与 `drafts/chapter-03-appraisal-sheet.md` 初稿。
+- 删除已被第1章吸收的 `drafts/opening-fragment.md`。
+- 为第4章建立泡沫后就业/教育支出/旧钞主题来源卡，并完成 `drafts/chapter-04-smell-of-old-banknote.md` 初稿。
+- 为第5章建立古籍数字化/OCR工作流来源卡，完成 `drafts/chapter-05-no-empty-room.md` 初稿。
+- 补充江户教育来源卡，完成 `drafts/chapter-06-patched-paper.md` 初稿；第一部「缺字」六章初稿完成。
+- 创建第7、8章章节卡，补充当代教育与中世寺院外围来源边界，完成 `drafts/chapter-07-blank-on-the-list.md` 与 `drafts/chapter-08-sutra-outside-the-gate.md` 初稿。
+- 创建第9、10章章节卡，建立霉斑保存来源卡，完成 `drafts/chapter-09-mold-stain.md` 与 `drafts/chapter-10-word-not-for-sale.md` 初稿。
+- 创建第11、12章章节卡，补充战后升学来源边界，完成 `drafts/chapter-11-renewal-email.md` 与 `drafts/chapter-12-admission-letter.md` 初稿；第二部「门」完成。
+- 创建第13、14章章节卡与口述史/家庭档案来源卡，完成 `drafts/chapter-13-ticket.md` 与 `drafts/chapter-14-fathers-abacus.md` 初稿。
+- 创建第15、16章章节卡，完成凛有限视角 `drafts/chapter-15-wrong-answer-notebook.md` 与藤七借札后续 `drafts/chapter-16-borrowing-tally.md` 初稿。
+- 创建第17、18章章节卡与企业内定/宿舍来源卡，完成 `drafts/chapter-17-parallel-variants.md` 与 `drafts/chapter-18-job-offer.md` 初稿；第三部「读书的人」完成。
+- 创建第19、20章章节卡，补充福泽/庆应高层背景，完成 `drafts/chapter-19-postmark.md` 与 `drafts/chapter-20-type-case.md` 初稿。
+- 创建第21、22章章节卡与住房/郊区来源卡，完成 `drafts/chapter-21-single-answer.md` 与 `drafts/chapter-22-school-before-station.md` 初稿。
+- 创建第23、24章章节卡与私人修复来源卡，完成 `drafts/chapter-23-repair-receipt.md` 与 `drafts/chapter-24-old-translation.md` 初稿；第四部「西洋事情」完成。
+- 创建第25、26章章节卡与学生宿舍/奖学金来源卡，完成 `drafts/chapter-25-school-choice.md` 与 `drafts/chapter-26-dormitory-light.md` 初稿。
+- 创建第27、28章章节卡与公共机构接收来源卡，完成 `drafts/chapter-27-renewal-failed.md` 与 `drafts/chapter-28-bubble-glass-door.md` 初稿。
+- 创建第29、30章章节卡与家庭照护/非正规劳动来源卡，完成 `drafts/chapter-29-not-an-asset.md` 与 `drafts/chapter-30-no-villain.md` 初稿；第五部「不掉下去」完成。
+- 创建第31—33章章节卡与档案访问/传来来源卡，完成 `drafts/chapter-31-teachers-letter.md`、`drafts/chapter-32-before-crossing.md`、`drafts/chapter-33-changan-paper-sound.md` 初稿。
+- 创建第34—36章章节卡，完成 `drafts/chapter-34-parallel-preservation.md`、`drafts/chapter-35-ordinary-exercise-book.md`、`drafts/chapter-36-missing-page.md` 初稿；全书第一版初稿完成。
+- 创建 `project/12-revision-plan.md` 与 `review-memos/2026-07-25-whole-book-review-pass-1.md`，完成第一轮整书审读和第二轮修订规划。
+- 完成第一批P0史料复核：核对 CBETA `T09n0262.xml` 与 NDL Material Acquisition 页面，更新三张来源卡，并记录 `review-memos/2026-07-25-p0-source-audit-1.md`。
+- 完成第二批P0史料复核：用 NDL Search SRU 检索法华经训点/写本研究入口，更新 `source-ledger/japanese-kanbun-and-sutra-reading.md`，并记录 `review-memos/2026-07-25-p0-source-audit-2.md`。
+- 完成第三批P0史料复核：复核厚生劳动省无期转化规则并尝试机构寄赠流程检索，更新 `source-ledger/contemporary-education-and-mobility.md` 与第二轮修订计划，记录 `review-memos/2026-07-25-p0-source-audit-3.md`。
+- 第二轮扩写第31—33章：补强档案阅览限制、日本传抄现场的纸张/读诵压力、长安译场的低位抄录与文学性重构边界。
+- 第二轮扩写第34—36章：将机构线改得更保守，强调评估/面谈不等于接收；补强美咲、理惠、凛在结尾的具体选择。
+- 第二轮扩写第21、25、27、28章：补强项目演示压力、凛开放日、无期转化门槛前的岗位条件恶化、泡沫期家庭账面选择。
 - 创建阶段审查记录 `review-memos/2026-07-25-structure-bootstrap.md`。
 - 已运行 `bash scripts/check-project.sh`，结果见阶段审查记录。
+- 创建开篇三章审稿记录 `review-memos/2026-07-25-opening-chapters-01-03.md`。
 
 ## 核心设定锁定
 
@@ -61,7 +88,68 @@
 - `source-ledger/fukuzawa-printing-and-western-learning.md`
 - `source-ledger/postwar-mobility-and-corporate-life.md`
 - `source-ledger/contemporary-education-and-mobility.md`
+- `source-ledger/bubble-after-employment-education.md`
+- `source-ledger/digital-archive-ocr-workflow.md`
+- `source-ledger/medieval-temple-lay-practice.md`
+- `source-ledger/mold-conservation-and-appraisal.md`
+- `source-ledger/oral-history-and-family-archives.md`
+- `source-ledger/corporate-recruitment-dormitory-1970s.md`
+- `source-ledger/postwar-housing-suburb-school.md`
+- `source-ledger/private-conservation-repair.md`
+- `source-ledger/postwar-student-dormitory-scholarship.md`
+- `source-ledger/public-institution-donation-deposit.md`
+- `source-ledger/family-care-nonregular-2000s.md`
+- `source-ledger/archive-access-and-provenance.md`
 - `source-ledger/modern-estate-and-book-disposal.md`
+
+## 第二轮修订资料
+
+- `project/12-revision-plan.md`
+- `review-memos/2026-07-25-whole-book-review-pass-1.md`
+- `review-memos/2026-07-25-p0-source-audit-1.md`
+- `review-memos/2026-07-25-p0-source-audit-2.md`
+- `review-memos/2026-07-25-p0-source-audit-3.md`
+
+## 当前正文进度
+
+| 章节 | 文件 | 状态 | 备注 |
+|---|---|---|---|
+| 第1章 刮掉的善 | `drafts/chapter-01-scraped-good.md` | 初稿完成 | 建立旧宅、双重期限、缺字、美咲冲突和第一次触发 |
+| 第2章 读不出口 | `drafts/chapter-02-unreadable-voice.md` | 初稿完成 | 完成第一次附着，选择“不敢入本文”，返回现代 |
+| 第3章 估价单 | `drafts/chapter-03-appraisal-sheet.md` | 初稿完成 | 返回现代，沈砚提出“不入本文/备注”方案，美咲暂缓抄本处置并引出旧钞线索 |
+| 第4章 旧钞的气味 | `drafts/chapter-04-smell-of-old-banknote.md` | 初稿完成 | 泡沫后家庭餐桌，继续支付一个月塾费，旧钞夹入祖父笔记 |
+| 第5章 没有空房间 | `drafts/chapter-05-no-empty-room.md` | 初稿完成 | 沈砚以“待校层”处理缺字，不讲穿越；补纸店印出现 |
+| 第6章 补纸 | `drafts/chapter-06-patched-paper.md` | 初稿完成 | 江户商家女儿阿澄偷留补纸一角，教育机会与家计绑定 |
+| 第7章 名册上的空格 | `drafts/chapter-07-blank-on-the-list.md` | 初稿完成 | 塾面谈与强化班，店印照片对应祖父旧信寺名 |
+| 第8章 门外的经 | `drafts/chapter-08-sutra-outside-the-gate.md` | 初稿完成 | 中世寺院外围，藤七请求抄经给病母，经卷留下潮湿痕迹 |
+| 第9章 霉斑 | `drafts/chapter-09-mold-stain.md` | 初稿完成 | 霉斑作为损坏风险与流转证据，发现明治铅笔旁注 |
+| 第10章 不能上架的词 | `drafts/chapter-10-word-not-for-sale.md` | 初稿完成 | 明治印刷所压缩旧词，铅笔旁注连接现代霉斑 |
+| 第11章 续签邮件 | `drafts/chapter-11-renewal-email.md` | 初稿完成 | 美咲接受条件含糊续签，祖父录取通知出现 |
+| 第12章 录取通知 | `drafts/chapter-12-admission-letter.md` | 初稿完成 | 战后地方青年上京，车票与旧经包袱连接祖父上升经验 |
+| 第13章 车票 | `drafts/chapter-13-ticket.md` | 初稿完成 | 现代访谈祖父旧学生，车票从证据变成隐私边界 |
+| 第14章 父亲的算盘 | `drafts/chapter-14-fathers-abacus.md` | 初稿完成 | 阿澄能看账却不能公开说，补纸背面显出借札痕 |
+| 第15章 错题本 | `drafts/chapter-15-wrong-answer-notebook.md` | 初稿完成 | 凛交出错题本和真实志望，用擦写经验识别“借”字重描线 |
+| 第16章 借札 | `drafts/chapter-16-borrowing-tally.md` | 初稿完成 | 藤七以三日劳役偿还经卷受潮责任，获得不用归还的残纸 |
+| 第17章 并列异文 | `drafts/chapter-17-parallel-variants.md` | 初稿完成 | 沈砚提交并列异文表，理惠拿出企业内定书 |
+| 第18章 内定 | `drafts/chapter-18-job-offer.md` | 初稿完成 | 1970年代田村接受企业内定，寄回复印片给诚一 |
+| 第19章 邮戳 | `drafts/chapter-19-postmark.md` | 初稿完成 | 美咲遮去家书隐私，允许沈砚看邮戳和校样残页 |
+| 第20章 铅字匣 | `drafts/chapter-20-type-case.md` | 初稿完成 | 明治印刷所删旧注、改错字，校样残页寄入现代线 |
+| 第21章 唯一答案 | `drafts/chapter-21-single-answer.md` | 初稿完成 | 项目方要求唯一标准答案，沈砚双轨保存争议层 |
+| 第22章 车站前的学校 | `drafts/chapter-22-school-before-station.md` | 初稿完成 | 郊区小宅、学校和书架把上升成果固定为资产义务 |
+| 第23章 修复收据 | `drafts/chapter-23-repair-receipt.md` | 初稿完成 | 修复费用显露保存传统的家庭机会成本，“问长安旧译”出现 |
+| 第24章 旧译 | `drafts/chapter-24-old-translation.md` | 初稿完成 | 旧译表拒绝把“善巧方便”标误，明确 `upāya-kauśalya` 线索 |
+| 第25章 志望校 | `drafts/chapter-25-school-choice.md` | 初稿完成 | 凛说出京洛学院真实理由，老师指出非日式痕迹 |
+| 第26章 宿舍灯 | `drafts/chapter-26-dormitory-light.md` | 初稿完成 | 森田替诚一熄灯后抄写，拆解个人励志神话 |
+| 第27章 续约失败 | `drafts/chapter-27-renewal-failed.md` | 初稿完成 | 美咲续约条件恶化，暂停拍卖并发机构咨询 |
+| 第28章 泡沫的玻璃门 | `drafts/chapter-28-bubble-glass-door.md` | 初稿完成 | 年轻理惠见证泡沫期合理决定如何成为后世锁链 |
+| 第29章 不是资产 | `drafts/chapter-29-not-an-asset.md` | 初稿完成 | 众人听录音，沈砚牺牲项目时间补来源说明 |
+| 第30章 没有坏人 | `drafts/chapter-30-no-villain.md` | 初稿完成 | 2000年代家庭账本与书柜钥匙解释代际冲突无单一反派 |
+| 第31章 老师的信 | `drafts/chapter-31-teachers-letter.md` | 初稿完成 | 杉原信证明旧寺藏书整理线索，但明确传来未详 |
+| 第32章 渡海以前 | `drafts/chapter-32-before-crossing.md` | 初稿完成 | 日本早期传抄中正文顺读，旁边保留陌生音写痕迹 |
+| 第33章 长安纸声 | `drafts/chapter-33-changan-paper-sound.md` | 初稿完成 | 长安译场作为文学重构呈现“方便/善巧方便”选择，原本亦是翻译现场 |
+| 第34章 并列保存 | `drafts/chapter-34-parallel-preservation.md` | 初稿完成 | 沈砚提交并列异文报告，美咲决定旧宅出售但抄本等待机构评估 |
+| 第35章 普通练习册 | `drafts/chapter-35-ordinary-exercise-book.md` | 初稿完成 | 美咲重排凛志望顺序，发现祖父释文草稿而非经文缺页 |
+| 第36章 缺页 | `drafts/chapter-36-missing-page.md` | 初稿完成 | 公开数据保留缺字和候选，不补权威答案，抄本暂入机构评估 |
 
 ## 待研究优先级
 
