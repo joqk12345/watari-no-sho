@@ -13,10 +13,10 @@
 
 ## 当前版本
 
-- 当前版本：`0.2.1-core-setting-lock`
-- 当前阶段：核心设定锁定完成，进入前六章研究与试写准备
-- 正式章节：尚未开始
-- 声音测试：`drafts/opening-fragment.md`
+- 当前版本：`0.3.0-first-draft-revision-pass-1`
+- 当前阶段：全书第一版初稿完成，进入第二轮扩写、史料复核与整书修订
+- 正式章节：36章初稿已完成，见 `drafts/chapter-01-*` 至 `drafts/chapter-36-*`
+- 第二轮修订计划：见 `project/12-revision-plan.md`
 - 全书结构：六部36章，见 `project/10-detailed-outline.md`
 - 核心设定锁定：见 `project/11-core-setting-lock.md`
 
