@@ -59,6 +59,8 @@
 - 第二轮补短章第9、12、16、17、19、20、22、24、27、32、33章：基本清除1800字以下警告，并进一步强化每章生活谜题。
 - 新增 `project/15-limited-redemption-lens.md`，吸收有限救赎与迟到回应视角；扩写第12、16、26、31、35、36章，使跨时间结构不只揭谜，也让现代人物有限回应前人未完成的说明。
 - 创建 `review-memos/2026-08-01-source-detail-alignment-plan.md`，下一轮转入史料与细节对齐；暂停纯字数扩写，先确认可扩写细节与风险边界。
+- 完成史料与细节对齐第一批，更新9张来源卡，并记录 `review-memos/2026-08-01-source-detail-alignment-pass-1.md`；明确下一轮只能从可扩写细节清单中加厚，不再抽象补字。
+- 完成高风险细节专项复核第二批，记录 `review-memos/2026-08-02-high-risk-detail-research-pass-2.md`：确认《出三藏记集》“弘始八年夏/长安大寺/罗什执胡经口译秦语”线索；确认法护《正法华经》“善权品/善权方便”而非罗什正文“善巧方便”；补充真实法华经训读研究对象、NDL取得指南、JASSO日本育英会沿革和PPC隐私定义边界。
 - 创建阶段审查记录 `review-memos/2026-07-25-structure-bootstrap.md`。
 - 已运行 `bash scripts/check-project.sh`，结果见阶段审查记录。
 - 创建开篇三章审稿记录 `review-memos/2026-07-25-opening-chapters-01-03.md`。
@@ -124,44 +126,44 @@
 
 ## 当前正文进度
 
-| 章节 | 文件 | 状态 | 备注 |
-|---|---|---|---|
-| 第1章 刮掉的善 | `drafts/chapter-01-scraped-good.md` | 初稿完成 | 建立旧宅、双重期限、缺字、美咲冲突和第一次触发 |
-| 第2章 读不出口 | `drafts/chapter-02-unreadable-voice.md` | 初稿完成 | 完成第一次附着，选择“不敢入本文”，返回现代 |
-| 第3章 估价单 | `drafts/chapter-03-appraisal-sheet.md` | 初稿完成 | 返回现代，沈砚提出“不入本文/备注”方案，美咲暂缓抄本处置并引出旧钞线索 |
-| 第4章 旧钞的气味 | `drafts/chapter-04-smell-of-old-banknote.md` | 初稿完成 | 泡沫后家庭餐桌，继续支付一个月塾费，旧钞夹入祖父笔记 |
-| 第5章 没有空房间 | `drafts/chapter-05-no-empty-room.md` | 初稿完成 | 沈砚以“待校层”处理缺字，不讲穿越；补纸店印出现 |
-| 第6章 补纸 | `drafts/chapter-06-patched-paper.md` | 初稿完成 | 江户商家女儿阿澄偷留补纸一角，教育机会与家计绑定 |
-| 第7章 名册上的空格 | `drafts/chapter-07-blank-on-the-list.md` | 初稿完成 | 塾面谈与强化班，店印照片对应祖父旧信寺名 |
-| 第8章 门外的经 | `drafts/chapter-08-sutra-outside-the-gate.md` | 初稿完成 | 中世寺院外围，藤七请求抄经给病母，经卷留下潮湿痕迹 |
-| 第9章 霉斑 | `drafts/chapter-09-mold-stain.md` | 初稿完成 | 霉斑作为损坏风险与流转证据，发现明治铅笔旁注 |
-| 第10章 不能上架的词 | `drafts/chapter-10-word-not-for-sale.md` | 初稿完成 | 明治印刷所压缩旧词，铅笔旁注连接现代霉斑 |
-| 第11章 续签邮件 | `drafts/chapter-11-renewal-email.md` | 初稿完成 | 美咲接受条件含糊续签，祖父录取通知出现 |
-| 第12章 录取通知 | `drafts/chapter-12-admission-letter.md` | 初稿完成 | 战后地方青年上京，车票与旧经包袱连接祖父上升经验 |
-| 第13章 车票 | `drafts/chapter-13-ticket.md` | 初稿完成 | 现代访谈祖父旧学生，车票从证据变成隐私边界 |
-| 第14章 父亲的算盘 | `drafts/chapter-14-fathers-abacus.md` | 初稿完成 | 阿澄能看账却不能公开说，补纸背面显出借札痕 |
-| 第15章 错题本 | `drafts/chapter-15-wrong-answer-notebook.md` | 初稿完成 | 凛交出错题本和真实志望，用擦写经验识别“借”字重描线 |
-| 第16章 借札 | `drafts/chapter-16-borrowing-tally.md` | 初稿完成 | 藤七以三日劳役偿还经卷受潮责任，获得不用归还的残纸 |
-| 第17章 并列异文 | `drafts/chapter-17-parallel-variants.md` | 初稿完成 | 沈砚提交并列异文表，理惠拿出企业内定书 |
-| 第18章 内定 | `drafts/chapter-18-job-offer.md` | 初稿完成 | 1970年代田村接受企业内定，寄回复印片给诚一 |
-| 第19章 邮戳 | `drafts/chapter-19-postmark.md` | 初稿完成 | 美咲遮去家书隐私，允许沈砚看邮戳和校样残页 |
-| 第20章 铅字匣 | `drafts/chapter-20-type-case.md` | 初稿完成 | 明治印刷所删旧注、改错字，校样残页寄入现代线 |
-| 第21章 唯一答案 | `drafts/chapter-21-single-answer.md` | 初稿完成 | 项目方要求唯一标准答案，沈砚双轨保存争议层 |
-| 第22章 车站前的学校 | `drafts/chapter-22-school-before-station.md` | 初稿完成 | 郊区小宅、学校和书架把上升成果固定为资产义务 |
-| 第23章 修复收据 | `drafts/chapter-23-repair-receipt.md` | 初稿完成 | 修复费用显露保存传统的家庭机会成本，“问长安旧译”出现 |
-| 第24章 旧译 | `drafts/chapter-24-old-translation.md` | 初稿完成 | 旧译表拒绝把“善巧方便”标误，明确 `upāya-kauśalya` 线索 |
-| 第25章 志望校 | `drafts/chapter-25-school-choice.md` | 初稿完成 | 凛说出京洛学院真实理由，老师指出非日式痕迹 |
-| 第26章 宿舍灯 | `drafts/chapter-26-dormitory-light.md` | 初稿完成 | 森田替诚一熄灯后抄写，拆解个人励志神话 |
-| 第27章 续约失败 | `drafts/chapter-27-renewal-failed.md` | 初稿完成 | 美咲续约条件恶化，暂停拍卖并发机构咨询 |
-| 第28章 泡沫的玻璃门 | `drafts/chapter-28-bubble-glass-door.md` | 初稿完成 | 年轻理惠见证泡沫期合理决定如何成为后世锁链 |
-| 第29章 不是资产 | `drafts/chapter-29-not-an-asset.md` | 初稿完成 | 众人听录音，沈砚牺牲项目时间补来源说明 |
-| 第30章 没有坏人 | `drafts/chapter-30-no-villain.md` | 初稿完成 | 2000年代家庭账本与书柜钥匙解释代际冲突无单一反派 |
-| 第31章 老师的信 | `drafts/chapter-31-teachers-letter.md` | 初稿完成 | 杉原信证明旧寺藏书整理线索，但明确传来未详 |
-| 第32章 渡海以前 | `drafts/chapter-32-before-crossing.md` | 初稿完成 | 日本早期传抄中正文顺读，旁边保留陌生音写痕迹 |
-| 第33章 长安纸声 | `drafts/chapter-33-changan-paper-sound.md` | 初稿完成 | 长安译场作为文学重构呈现“方便/善巧方便”选择，原本亦是翻译现场 |
-| 第34章 并列保存 | `drafts/chapter-34-parallel-preservation.md` | 初稿完成 | 沈砚提交并列异文报告，美咲决定旧宅出售但抄本等待机构评估 |
-| 第35章 普通练习册 | `drafts/chapter-35-ordinary-exercise-book.md` | 初稿完成 | 美咲重排凛志望顺序，发现祖父释文草稿而非经文缺页 |
-| 第36章 缺页 | `drafts/chapter-36-missing-page.md` | 初稿完成 | 公开数据保留缺字和候选，不补权威答案，抄本暂入机构评估 |
+| 章节          | 文件                                            | 状态   | 备注                                    |
+| ----------- | --------------------------------------------- | ---- | ------------------------------------- |
+| 第1章 刮掉的善    | `drafts/chapter-01-scraped-good.md`           | 初稿完成 | 建立旧宅、双重期限、缺字、美咲冲突和第一次触发               |
+| 第2章 读不出口    | `drafts/chapter-02-unreadable-voice.md`       | 初稿完成 | 完成第一次附着，选择“不敢入本文”，返回现代                |
+| 第3章 估价单     | `drafts/chapter-03-appraisal-sheet.md`        | 初稿完成 | 返回现代，沈砚提出“不入本文/备注”方案，美咲暂缓抄本处置并引出旧钞线索  |
+| 第4章 旧钞的气味   | `drafts/chapter-04-smell-of-old-banknote.md`  | 初稿完成 | 泡沫后家庭餐桌，继续支付一个月塾费，旧钞夹入祖父笔记            |
+| 第5章 没有空房间   | `drafts/chapter-05-no-empty-room.md`          | 初稿完成 | 沈砚以“待校层”处理缺字，不讲穿越；补纸店印出现              |
+| 第6章 补纸      | `drafts/chapter-06-patched-paper.md`          | 初稿完成 | 江户商家女儿阿澄偷留补纸一角，教育机会与家计绑定              |
+| 第7章 名册上的空格  | `drafts/chapter-07-blank-on-the-list.md`      | 初稿完成 | 塾面谈与强化班，店印照片对应祖父旧信寺名                  |
+| 第8章 门外的经    | `drafts/chapter-08-sutra-outside-the-gate.md` | 初稿完成 | 中世寺院外围，藤七请求抄经给病母，经卷留下潮湿痕迹             |
+| 第9章 霉斑      | `drafts/chapter-09-mold-stain.md`             | 初稿完成 | 霉斑作为损坏风险与流转证据，发现明治铅笔旁注                |
+| 第10章 不能上架的词 | `drafts/chapter-10-word-not-for-sale.md`      | 初稿完成 | 明治印刷所压缩旧词，铅笔旁注连接现代霉斑                  |
+| 第11章 续签邮件   | `drafts/chapter-11-renewal-email.md`          | 初稿完成 | 美咲接受条件含糊续签，祖父录取通知出现                   |
+| 第12章 录取通知   | `drafts/chapter-12-admission-letter.md`       | 初稿完成 | 战后地方青年上京，车票与旧经包袱连接祖父上升经验              |
+| 第13章 车票     | `drafts/chapter-13-ticket.md`                 | 初稿完成 | 现代访谈祖父旧学生，车票从证据变成隐私边界                 |
+| 第14章 父亲的算盘  | `drafts/chapter-14-fathers-abacus.md`         | 初稿完成 | 阿澄能看账却不能公开说，补纸背面显出借札痕                 |
+| 第15章 错题本    | `drafts/chapter-15-wrong-answer-notebook.md`  | 初稿完成 | 凛交出错题本和真实志望，用擦写经验识别“借”字重描线            |
+| 第16章 借札     | `drafts/chapter-16-borrowing-tally.md`        | 初稿完成 | 藤七以三日劳役偿还经卷受潮责任，获得不用归还的残纸             |
+| 第17章 并列异文   | `drafts/chapter-17-parallel-variants.md`      | 初稿完成 | 沈砚提交并列异文表，理惠拿出企业内定书                   |
+| 第18章 内定     | `drafts/chapter-18-job-offer.md`              | 初稿完成 | 1970年代田村接受企业内定，寄回复印片给诚一               |
+| 第19章 邮戳     | `drafts/chapter-19-postmark.md`               | 初稿完成 | 美咲遮去家书隐私，允许沈砚看邮戳和校样残页                 |
+| 第20章 铅字匣    | `drafts/chapter-20-type-case.md`              | 初稿完成 | 明治印刷所删旧注、改错字，校样残页寄入现代线                |
+| 第21章 唯一答案   | `drafts/chapter-21-single-answer.md`          | 初稿完成 | 项目方要求唯一标准答案，沈砚双轨保存争议层                 |
+| 第22章 车站前的学校 | `drafts/chapter-22-school-before-station.md`  | 初稿完成 | 郊区小宅、学校和书架把上升成果固定为资产义务                |
+| 第23章 修复收据   | `drafts/chapter-23-repair-receipt.md`         | 初稿完成 | 修复费用显露保存传统的家庭机会成本，“问长安旧译”出现           |
+| 第24章 旧译     | `drafts/chapter-24-old-translation.md`        | 初稿完成 | 旧译表拒绝把“善巧方便”标误，明确 `upāya-kauśalya` 线索 |
+| 第25章 志望校    | `drafts/chapter-25-school-choice.md`          | 初稿完成 | 凛说出京洛学院真实理由，老师指出非日式痕迹                 |
+| 第26章 宿舍灯    | `drafts/chapter-26-dormitory-light.md`        | 初稿完成 | 森田替诚一熄灯后抄写，拆解个人励志神话                   |
+| 第27章 续约失败   | `drafts/chapter-27-renewal-failed.md`         | 初稿完成 | 美咲续约条件恶化，暂停拍卖并发机构咨询                   |
+| 第28章 泡沫的玻璃门 | `drafts/chapter-28-bubble-glass-door.md`      | 初稿完成 | 年轻理惠见证泡沫期合理决定如何成为后世锁链                 |
+| 第29章 不是资产   | `drafts/chapter-29-not-an-asset.md`           | 初稿完成 | 众人听录音，沈砚牺牲项目时间补来源说明                   |
+| 第30章 没有坏人   | `drafts/chapter-30-no-villain.md`             | 初稿完成 | 2000年代家庭账本与书柜钥匙解释代际冲突无单一反派            |
+| 第31章 老师的信   | `drafts/chapter-31-teachers-letter.md`        | 初稿完成 | 杉原信证明旧寺藏书整理线索，但明确传来未详                 |
+| 第32章 渡海以前   | `drafts/chapter-32-before-crossing.md`        | 初稿完成 | 日本早期传抄中正文顺读，旁边保留陌生音写痕迹                |
+| 第33章 长安纸声   | `drafts/chapter-33-changan-paper-sound.md`    | 初稿完成 | 长安译场作为文学重构呈现“方便/善巧方便”选择，原本亦是翻译现场      |
+| 第34章 并列保存   | `drafts/chapter-34-parallel-preservation.md`  | 初稿完成 | 沈砚提交并列异文报告，美咲决定旧宅出售但抄本等待机构评估          |
+| 第35章 普通练习册  | `drafts/chapter-35-ordinary-exercise-book.md` | 初稿完成 | 美咲重排凛志望顺序，发现祖父释文草稿而非经文缺页              |
+| 第36章 缺页     | `drafts/chapter-36-missing-page.md`           | 初稿完成 | 公开数据保留缺字和候选，不补权威答案，抄本暂入机构评估           |
 
 ## 待研究优先级
 

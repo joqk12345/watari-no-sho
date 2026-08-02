@@ -43,10 +43,10 @@
 
 ## 来源
 
-| 等级 | 来源 | 支持内容 | 备注 |
-|---|---|---|---|
-| B/C | National Archives, Mold Damage | 霉菌在高温、高相对湿度、低空气流通环境中生长；发霉材料应隔离在凉爽干燥通风处 | 2026-07-25 联网核对 |
-| B/C | National Archives, Mold and Mildew: Prevention of Microorganism Growth in Museum Collections | 温湿度控制降低微生物生长风险，不能完全消除 | 2026-07-25 联网核对 |
+| 等级  | 来源                                                                                           | 支持内容                                   | 备注              |
+| --- | -------------------------------------------------------------------------------------------- | -------------------------------------- | --------------- |
+| B/C | National Archives, Mold Damage                                                               | 霉菌在高温、高相对湿度、低空气流通环境中生长；发霉材料应隔离在凉爽干燥通风处 | 2026-07-25 联网核对 |
+| B/C | National Archives, Mold and Mildew: Prevention of Microorganism Growth in Museum Collections | 温湿度控制降低微生物生长风险，不能完全消除                  | 2026-07-25 联网核对 |
 
 ## 待进一步核实
 
