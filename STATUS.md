@@ -61,6 +61,7 @@
 - 创建 `review-memos/2026-08-01-source-detail-alignment-plan.md`，下一轮转入史料与细节对齐；暂停纯字数扩写，先确认可扩写细节与风险边界。
 - 完成史料与细节对齐第一批，更新9张来源卡，并记录 `review-memos/2026-08-01-source-detail-alignment-pass-1.md`；明确下一轮只能从可扩写细节清单中加厚，不再抽象补字。
 - 完成高风险细节专项复核第二批，记录 `review-memos/2026-08-02-high-risk-detail-research-pass-2.md`：确认《出三藏记集》“弘始八年夏/长安大寺/罗什执胡经口译秦语”线索；确认法护《正法华经》“善权品/善权方便”而非罗什正文“善巧方便”；补充真实法华经训读研究对象、NDL取得指南、JASSO日本育英会沿革和PPC隐私定义边界。
+- 第33章终局史料边界扩写：补充低位抄录者的接纸、节纸、重抄和草稿收拢动作；保持“方便/善巧方便”为文学性重构，不增加未经核实的译场制度细节。
 - 创建阶段审查记录 `review-memos/2026-07-25-structure-bootstrap.md`。
 - 已运行 `bash scripts/check-project.sh`，结果见阶段审查记录。
 - 创建开篇三章审稿记录 `review-memos/2026-07-25-opening-chapters-01-03.md`。
