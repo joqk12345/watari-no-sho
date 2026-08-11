@@ -1,12 +1,14 @@
 # 变更记录
 
-## 未发布（2026-08-11）
+## 0.3.1-revision-pass-2（2026-08-11）
 
 - 将黑船来航素材嵌入第10章《不能上架的词》：以1853年后的浦贺来航图、海防传闻和印刷选择表现信息如何被压缩、拆分和传播。
 - 更新 `source-ledger/fukuzawa-printing-and-western-learning.md`，记录黑船素材的史料边界：不把黑船写成日本首次接触外部世界或明治维新的单一原因。
 - 新增 `project/16-structural-reinterpretation-lens.md`，吸收“假问题→真问题”“线索意义回溯改变”“结果已知而过程未知”的结构修订方法。
 - 微调第1章和第36章：将缺字从字形谜题推进为正文/旁注位置问题，并以字段锁定、候选层和图像证据的具体动作收束结尾。
 - 新增黑船素材与结构性重释相关审读记录；`git diff --check` 与 `bash scripts/check-project.sh` 均通过。
+- 新增 `source-ledger/chinese-discourse-on-japan.md`：将中文播客对日本的观察定位为沈砚外部视角的话语材料，不作为日本史实来源。
+- 新增 `review-memos/2026-08-11-chinese-discourse-material.md`，记录播客转述、自动字幕、民族性概括和事实核验边界。
 
 ## 0.3.0-first-draft-revision-pass-1
 

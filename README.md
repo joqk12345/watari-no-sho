@@ -13,12 +13,13 @@
 
 ## 当前版本
 
-- 当前版本：`0.3.0-first-draft-revision-pass-1`
+- 当前版本：`0.3.1-revision-pass-2`
 - 当前阶段：全书第一版初稿完成，进入第二轮扩写、史料复核与第三轮结构性重释修订
 - 正式章节：36章初稿已完成，见 `drafts/chapter-01-*` 至 `drafts/chapter-36-*`
 - 正文规模：约7.1万汉字；当前仍是修订稿，不是出版稿
 - 第二轮修订计划：见 `project/12-revision-plan.md`
 - 结构性重释镜头：见 `project/16-structural-reinterpretation-lens.md`
+- 中文语境日本文化材料：见 `source-ledger/chinese-discourse-on-japan.md`，仅作为沈砚外部视角研究材料
 - 全书结构：六部36章，见 `project/10-detailed-outline.md`
 - 核心设定锁定：见 `project/11-core-setting-lock.md`
 
@@ -66,6 +67,8 @@ templates/                        章节卡、史料卡、审稿记录模板
 drafts/                           正文草稿与声音测试
 chapter-briefs/                   每章写作前的任务卡
 source-ledger/                    史实、争议和艺术加工边界
+source-ledger/chinese-discourse-on-japan.md
+                                 中文语境中的日本文化想象与外部视角材料
 review-memos/                     阶段性审读记录
 scripts/check_novel.py            项目结构与文本基础检查
 scripts/check-project.sh          一键检查
