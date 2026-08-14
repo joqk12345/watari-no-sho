@@ -13,12 +13,13 @@
 
 ## 当前版本
 
-- 当前版本：`0.3.1-revision-pass-2`
-- 当前阶段：全书第一版初稿完成，进入第二轮扩写、史料复核与第三轮结构性重释修订
+- 当前版本：`0.3.2-mckee-structural-pass-1`
+- 当前阶段：全书第一版初稿完成，完成 McKee 结构重审与第17、21、34—36章因果链收紧，继续进行整书审读与史料复核
 - 正式章节：36章初稿已完成，见 `drafts/chapter-01-*` 至 `drafts/chapter-36-*`
 - 正文规模：约7.1万汉字；当前仍是修订稿，不是出版稿
 - 第二轮修订计划：见 `project/12-revision-plan.md`
 - 结构性重释镜头：见 `project/16-structural-reinterpretation-lens.md`
+- McKee 结构修订记录：见 `review-memos/2026-08-14-mckee-structural-revision.md`
 - 中文语境日本文化材料：见 `source-ledger/chinese-discourse-on-japan.md`，仅作为沈砚外部视角研究材料
 - 全书结构：六部36章，见 `project/10-detailed-outline.md`
 - 核心设定锁定：见 `project/11-core-setting-lock.md`
@@ -70,6 +71,8 @@ source-ledger/                    史实、争议和艺术加工边界
 source-ledger/chinese-discourse-on-japan.md
                                  中文语境中的日本文化想象与外部视角材料
 review-memos/                     阶段性审读记录
+review-memos/2026-08-14-mckee-structural-revision.md
+                                 McKee 结构重审与第17、21、34—36章修订记录
 scripts/check_novel.py            项目结构与文本基础检查
 scripts/check-project.sh          一键检查
 ```
@@ -84,6 +87,7 @@ scripts/check-project.sh          一键检查
 - “文化转译”和“阶层流动”通过人物选择呈现；
 - 历史事实有来源账本，虚构细节有明确边界；
 - 正文不写学术脚注，不把小说写成文化讲座。
+- 高潮不依赖人为扩大的灾难；通过手续、延期、费用、资格和责任记录呈现制度性代价。
 
 ## 提交前检查
 
