@@ -4,7 +4,7 @@
 
 - 工作书名：《渡海之书》
 - 当前版本：0.3.2-mckee-structural-pass-1
-- 当前阶段：古代日本平行重构 Phase 1，已建立三阶段结构、人物方案、研究计划和第一组章节卡，尚未进入大规模正文重写
+- 当前阶段：古代日本平行重构 Phase 2，已完成 P0 研究第一轮与第1—3章试写，等待试写复盘后再扩展
 - 正文状态：已完成正式第1—36章初稿；全书第一版初稿完成，暂不新增主线章节
 - 目标章节数：36章
 - 初稿目标：约10万—14万汉字
@@ -23,6 +23,7 @@
 - 新研究计划：`project/19-ancient-japan-research-plan.md`
 - 新连续性账本：`project/20-ancient-japan-continuity-ledger.md`
 - 第一组试写章节卡：第1—10章；本阶段不写大规模正文。
+- 2026-08-15 完成 Phase 2 第一轮研究与第1—3章试写；研究记录：`review-memos/2026-08-15-ancient-japan-research-pass-1.md`；试写正文位于 `drafts/ancient-japan/`。
 
 ## 已完成
 
