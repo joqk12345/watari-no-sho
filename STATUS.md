@@ -4,7 +4,7 @@
 
 - 工作书名：《渡海之书》
 - 当前版本：0.3.2-mckee-structural-pass-1
-- 当前阶段：全书第一版初稿完成，进入整书 McKee 结构重审与因果收紧
+- 当前阶段：古代日本平行重构 Phase 1，已建立三阶段结构、人物方案、研究计划和第一组章节卡，尚未进入大规模正文重写
 - 正文状态：已完成正式第1—36章初稿；全书第一版初稿完成，暂不新增主线章节
 - 目标章节数：36章
 - 初稿目标：约10万—14万汉字
@@ -14,6 +14,15 @@
 
 - 2026-08-14 完成 McKee 重审：确认高潮力量来自多个制度动作的汇合，不新增灾难性牺牲；收紧第17、21、34—36章的“待校层—职业风险—家庭成本—保留缺字”因果链。
 - 修订记录：`review-memos/2026-08-14-mckee-structural-revision.md`
+
+## 古代日本平行重构
+
+- 2026-08-15 在 `restructure/ancient-japan-mckee` 分支进入 Phase 1，采用“飞鸟/奈良 → 平安 → 镰仓/南北朝”三阶段方案，并吸收三名日本历史局部主角策略。
+- 新结构：`project/17-ancient-japan-structure.md`
+- 新人物方案：`project/18-ancient-japan-character-plan.md`
+- 新研究计划：`project/19-ancient-japan-research-plan.md`
+- 新连续性账本：`project/20-ancient-japan-continuity-ledger.md`
+- 第一组试写章节卡：第1—10章；本阶段不写大规模正文。
 
 ## 已完成
 
