@@ -25,6 +25,7 @@
 - 第一组试写章节卡：第1—10章；本阶段不写大规模正文。
 - 2026-08-15 完成 Phase 2 第一轮研究与第1—3章试写；研究记录：`review-memos/2026-08-15-ancient-japan-research-pass-1.md`；试写正文位于 `drafts/ancient-japan/`。
 - 2026-08-15 完成第1—3章 McKee 试写复盘，确认因果链可继续扩展至第4—6章；复盘记录：`review-memos/2026-08-15-ancient-japan-mckee-trial-review.md`。
+- 2026-08-15 完成新世界线第1—10章第一组试写与 Phase 2 复盘；复盘记录：`review-memos/2026-08-15-ancient-japan-phase-2-review.md`。暂不扩展第11—20章，先处理三名历史人物的史料边界和物件传递桥梁。
 
 ## 已完成
 
