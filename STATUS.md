@@ -10,6 +10,16 @@
 - 初稿目标：约10万—14万汉字
 - 叙事结构：现代调查线与历史附着线双螺旋、非线性推进
 
+## 平行世界实验分支
+
+- 2026-08-16 在 `experiment/parallel-world` 建立“现代顺行、历史逆流”的四部36章试编本；不修改根目录正式章节卡与正文。
+- 已先完成 `experiments/parallel-world/chapter-briefs/` 36张实验章节卡，再按卡重排并修订 `experiments/parallel-world/drafts/` 36章正文转场。
+- 实验结构案：`project/26-parallel-world-reverse-provenance-structure.md`；实验连续性：`experiments/parallel-world/continuity-ledger.md`。
+- 阶段记录：`review-memos/2026-08-16-parallel-world-reverse-provenance-prototype.md`。
+- 2026-08-16 完成现代线研究与重构第二轮：拆分相续税/买卖交付/清运三只时钟；将第11章降为继续意向而非续约；第27章不判断无期转化规避；第34—36章改为前期资料讨论且抄本会后由高桥家带回。
+- 研究卡：`experiments/parallel-world/source-ledger/modern-decision-chain.md`；记录：`review-memos/2026-08-16-parallel-world-modern-research-restructure-pass-2.md`。
+- 正式版本号、根目录36章状态与主版本裁决均不变。
+
 ## 最近结构审读
 
 - 2026-08-16 按整书复核结论完成主版本重点章节重构第一轮：删除中世固定“三日劳役”制度暗示；附着姓名不进入现代报告；长安不再出现可辨认“善巧”草稿；兑现美咲现金损失、沈砚下一批权限丧失及纱季低权限误读。

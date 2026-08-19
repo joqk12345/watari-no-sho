@@ -1,5 +1,16 @@
 # 变更记录
 
+## 未发布：parallel-world-reverse-provenance（2026-08-16）
+
+- 在 `experiment/parallel-world` 分支建立不覆盖正式稿的四部36章试编本，采用“现代时间顺行、历史证据从2000年代逆流至长安”的结构。
+- 新增 `project/26-parallel-world-reverse-provenance-structure.md`，记录重排矩阵、结构硬约束和试验判定标准。
+- 先完成 `experiments/parallel-world/chapter-briefs/` 36张实验章节卡，再重排、重编号并修订 `experiments/parallel-world/drafts/` 36章正文转场。
+- 新增实验连续性账本与第一轮审读记录；根目录正式章节卡、正文和正式连续性账本保持不变。
+- 完成现代线研究与重构第二轮：拆分相续税申报、买卖交付和清运预约三只时钟；将第11章改为继续意向确认而非续约成立；第27章不判断无期转化规避或违法性。
+- 将虚构塾的十月短期课程与统一招生制度分开；将第34—36章机构线降为前期资料讨论，不构成接收、保管、购买或公开承诺，抄本会后仍由高桥家带回。
+- 新增 `experiments/parallel-world/source-ledger/modern-decision-chain.md` 与 `review-memos/2026-08-16-parallel-world-modern-research-restructure-pass-2.md`。
+- 更新 `README.md`、`STATUS.md` 和本变更记录，明确正式版与平行实验版的文件边界。
+
 ## 0.3.4-current-chapter-restructure-pass-1（2026-08-16）
 
 - 按整书重构结论修订主版本第1—3、5、8—9、16—17、21、27、32—34、36章。

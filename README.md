@@ -13,16 +13,27 @@
 
 ## 当前版本
 
-- 当前版本：`0.3.2-mckee-structural-pass-1`
-- 当前阶段：全书第一版初稿完成，完成 McKee 结构重审与第17、21、34—36章因果链收紧，继续进行整书审读与史料复核
-- 正式章节：36章初稿已完成，见 `drafts/chapter-01-*` 至 `drafts/chapter-36-*`
-- 正文规模：约7.1万汉字；当前仍是修订稿，不是出版稿
-- 第二轮修订计划：见 `project/12-revision-plan.md`
-- 结构性重释镜头：见 `project/16-structural-reinterpretation-lens.md`
-- McKee 结构修订记录：见 `review-memos/2026-08-14-mckee-structural-revision.md`
-- 中文语境日本文化材料：见 `source-ledger/chinese-discourse-on-japan.md`，仅作为沈砚外部视角研究材料
+- 正式版本：`0.3.4-current-chapter-restructure-pass-1`
+- 正式状态：根目录36章是唯一主版本，见 `drafts/chapter-01-*` 至 `drafts/chapter-36-*`
+- 正文规模：约7.2万汉字；当前仍是修订稿，不是出版稿
+- 当前阶段：主版本重点章节重构第一轮完成，继续进行结构审读与史料复核
+- 主版本重构总案：`project/25-current-chapter-restructure.md`
+- 主版本执行记录：`review-memos/2026-08-16-current-chapters-restructure-pass-1.md`
 - 全书结构：六部36章，见 `project/10-detailed-outline.md`
 - 核心设定锁定：见 `project/11-core-setting-lock.md`
+
+### 平行世界实验分支
+
+当前分支 `experiment/parallel-world` 另设一套不覆盖正式稿的结构试验：
+
+- 结构：四部36章，现代时间顺行、历史证据从2000年代逆流至长安；
+- 总案：`project/26-parallel-world-reverse-provenance-structure.md`；
+- 实验章节卡：`experiments/parallel-world/chapter-briefs/`；
+- 实验正文：`experiments/parallel-world/drafts/`；
+- 实验连续性：`experiments/parallel-world/continuity-ledger.md`；
+- 现代决定链研究：`experiments/parallel-world/source-ledger/modern-decision-chain.md`。
+
+实验版已完成第一轮完整试编及现代线研究重构。根目录正式章节卡、正文和正式连续性账本不因实验版改变。
 
 ## 核心设定锁定
 
@@ -31,7 +42,7 @@
 - 书名：**《渡海之书》**
 - 佛经传统：鸠摩罗什译《妙法莲华经》卷第二《方便品》
 - 抄本形态：平安末至镰仓初期形成的日本《方便品》训点抄本，属于鸠摩罗什译本日本传抄谱系
-- 长安术语：`upāya-kauśalya` 在“方便”与“善巧方便”之间的取舍；作为文学性重构，不写成可考证真实争论
+- 长安术语：罗什本正文采用“方便”，法护旧译可见“善权/善权方便”；“善巧方便”只作现代原语解释线索，不写入罗什草稿或日本抄本本文
 - 黑船素材：第10章以1853年后的浦贺来航图、海防传闻和印刷选择表现信息危机；不写成日本首次接触外部世界或明治维新的单一原因
 - 旧宅期限：2026年10月相续税申报期限 + 2026年11月底旧宅出售交割期限
 - 高桥美咲：京都私立大学有期契约职员，第四个合同年度
@@ -43,8 +54,10 @@
 
 1. `AGENTS.md`
 2. `STATUS.md`
-3. `project/00-project-context.md` 至 `project/11-core-setting-lock.md`
-4. 当前任务文件与相关章节卡
+3. `project/00-project-context.md` 至 `project/07-history-boundaries.md`
+4. 当前任务涉及的结构文件、连续性账本与相关章节卡
+
+在平行世界实验分支工作时，还应读取 `project/26-parallel-world-reverse-provenance-structure.md` 和 `experiments/parallel-world/continuity-ledger.md`。
 
 推荐不要一口气生成全书。先完成来源核实和章节卡，再写正式章节。
 
@@ -63,6 +76,11 @@ CODEX_START_PROMPT.md             可直接粘贴给 Codex 的启动指令
 project/                          小说长期上下文、结构、大纲、设定锁定
 project/10-detailed-outline.md    六部36章详细大纲
 project/11-core-setting-lock.md   核心设定锁定版
+project/25-current-chapter-restructure.md
+                                  正式版本重构总案
+project/26-parallel-world-reverse-provenance-structure.md
+                                  平行世界逆流证据结构总案
+experiments/parallel-world/       不覆盖正式稿的章节卡、正文、研究与连续性
 tasks/                            分阶段任务
 templates/                        章节卡、史料卡、审稿记录模板
 drafts/                           正文草稿与声音测试
@@ -71,8 +89,10 @@ source-ledger/                    史实、争议和艺术加工边界
 source-ledger/chinese-discourse-on-japan.md
                                  中文语境中的日本文化想象与外部视角材料
 review-memos/                     阶段性审读记录
-review-memos/2026-08-14-mckee-structural-revision.md
-                                 McKee 结构重审与第17、21、34—36章修订记录
+review-memos/2026-08-16-parallel-world-reverse-provenance-prototype.md
+                                  平行世界完整试编记录
+review-memos/2026-08-16-parallel-world-modern-research-restructure-pass-2.md
+                                  平行世界现代线研究与重构记录
 scripts/check_novel.py            项目结构与文本基础检查
 scripts/check-project.sh          一键检查
 ```
